@@ -1,0 +1,23 @@
+# Credentials - never commit these
+.env
+credentials.json
+token.json
+*.pickle
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Demo output
+demo_email_preview.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
