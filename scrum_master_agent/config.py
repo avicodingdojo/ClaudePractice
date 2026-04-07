@@ -5,11 +5,14 @@ Loads settings from environment variables (via .env file).
 
 import os
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import List
 
 from dotenv import load_dotenv
 
-load_dotenv()
+# Always load .env from the project root (two levels up from this file)
+_project_root = Path(__file__).resolve().parent.parent
+load_dotenv(dotenv_path=_project_root / ".env", override=True)
 
 
 @dataclass
